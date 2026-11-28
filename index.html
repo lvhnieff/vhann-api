@@ -1,0 +1,434 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d18">
+
+  <title>vhann REST API — Developer Platform</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+
+    <a href="#" class="brand">
+      <span>vhann <b>rest api</b></span>
+    </a>
+
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#endpoints">Endpoints</a>
+      <a href="#docs">Documentation</a>
+    </nav>
+
+    <a href="#endpoints" class="button primary">
+      Explore API ↗
+    </a>
+
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+
+  <section class="hero container">
+
+    <div class="hero-content">
+
+      <div class="status">
+        <span></span>
+        DEVELOPER API PLATFORM
+      </div>
+
+      <h1>
+        Build faster.<br>
+        <span>Integrate smarter.</span>
+      </h1>
+
+      <p>
+        Satu tempat untuk mengakses berbagai tools dan endpoint API
+        yang simpel, cepat, dan mudah diintegrasikan ke project kamu.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#endpoints" class="button primary">
+          Jelajahi Endpoint ↗
+        </a>
+
+        <a href="#docs" class="button secondary">
+          Dokumentasi
+        </a>
+      </div>
+
+      <div class="stats">
+
+        <div>
+          <h3>REST</h3>
+          <small>API Architecture</small>
+        </div>
+
+        <div>
+          <h3>JSON</h3>
+          <small>Response Format</small>
+        </div>
+
+        <div>
+          <h3>Simple</h3>
+          <small>Easy Integration</small>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- TERMINAL -->
+
+    <div class="terminal">
+
+      <div class="terminal-header">
+
+        <div class="dots">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <small>vhann-api / request.js</small>
+
+      </div>
+
+      <div class="terminal-code">
+
+        <p class="comment">// Make your first request</p>
+
+        <p>
+          <span class="purple">const</span> response =
+          <span class="purple">await</span> fetch(
+        </p>
+
+        <p class="green">
+          &nbsp;&nbsp;'https://your-domain.com/api/v1/ping'
+        </p>
+
+        <p>);</p>
+
+        <br>
+
+        <p>
+          <span class="purple">const</span> data =
+          <span class="purple">await</span> response.json();
+        </p>
+
+        <p>console.log(data);</p>
+
+      </div>
+
+      <div class="terminal-response">
+        {
+        <br>
+        &nbsp;&nbsp;"status": "success",
+        <br>
+        &nbsp;&nbsp;"message": "vhann API is running",
+        <br>
+        &nbsp;&nbsp;"creator": "vhann"
+        <br>
+        }
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FEATURES -->
+
+  <section id="features" class="container section">
+
+    <div class="section-heading">
+      <small>WHY VHANN API</small>
+      <h2>Built for developers.</h2>
+      <p>
+        Struktur yang rapi untuk membantu proses integrasi project.
+      </p>
+    </div>
+
+    <div class="features">
+
+      <div class="feature-card">
+        <div class="feature-icon">⌁</div>
+        <h3>Simple Integration</h3>
+        <p>
+          Gunakan HTTP request biasa dan terima response
+          dalam format JSON.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">ϟ</div>
+        <h3>Lightweight Design</h3>
+        <p>
+          Dokumentasi endpoint disusun ringkas dan mudah dipahami.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">⌘</div>
+        <h3>Developer Friendly</h3>
+        <p>
+          Contoh request dan response untuk mempermudah integrasi.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- API CATALOG -->
+
+  <section id="endpoints" class="container section">
+
+    <div class="section-heading">
+      <small>API CATALOG</small>
+      <h2>Explore our API.</h2>
+      <p>
+        Pilih kategori API sesuai kebutuhan project kamu.
+      </p>
+    </div>
+
+    <!-- DOWNLOADER -->
+
+    <div class="api-category">
+
+      <div class="category-heading">
+
+        <div>
+          <span class="category-label">CATEGORY 01</span>
+          <h3>Downloader API</h3>
+          <p>Download media dari berbagai platform.</p>
+        </div>
+
+        <span class="category-count">04 ENDPOINTS</span>
+
+      </div>
+
+      <div class="endpoint-list">
+
+        <div class="endpoint-card">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <code>/api/downloader/tiktok</code>
+          </div>
+          <p>Download video TikTok.</p>
+        </div>
+
+        <div class="endpoint-card">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <code>/api/downloader/instagram</code>
+          </div>
+          <p>Download media Instagram.</p>
+        </div>
+
+        <div class="endpoint-card">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <code>/api/downloader/youtube</code>
+          </div>
+          <p>Download video YouTube.</p>
+        </div>
+
+        <div class="endpoint-card">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <code>/api/downloader/facebook</code>
+          </div>
+          <p>Download video Facebook.</p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- MAKER -->
+
+    <div class="api-category">
+
+      <div class="category-heading">
+
+        <div>
+          <span class="category-label">CATEGORY 02</span>
+          <h3>Maker API</h3>
+          <p>Buat berbagai konten gambar dan sticker.</p>
+        </div>
+
+        <span class="category-count">03 ENDPOINTS</span>
+
+      </div>
+
+      <div class="endpoint-list">
+
+        <div class="endpoint-card">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <code>/api/maker/sticker</code>
+          </div>
+          <p>Membuat sticker dari gambar.</p>
+        </div>
+
+        <div class="endpoint-card">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <code>/api/maker/attp</code>
+          </div>
+          <p>Membuat sticker teks animasi.</p>
+        </div>
+
+        <div class="endpoint-card">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <code>/api/maker/emoji</code>
+          </div>
+          <p>Membuat gambar dari teks emoji.</p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- TOOLS -->
+
+    <div class="api-category">
+
+      <div class="category-heading">
+
+        <div>
+          <span class="category-label">CATEGORY 03</span>
+          <h3>Tools API</h3>
+          <p>Berbagai utilitas untuk kebutuhan developer.</p>
+        </div>
+
+        <span class="category-count">03 ENDPOINTS</span>
+
+      </div>
+
+      <div class="endpoint-list">
+
+        <div class="endpoint-card">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <code>/api/tools/shorturl</code>
+          </div>
+          <p>Membuat URL pendek.</p>
+        </div>
+
+        <div class="endpoint-card">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <code>/api/tools/qr</code>
+          </div>
+          <p>Membuat QR Code.</p>
+        </div>
+
+        <div class="endpoint-card">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <code>/api/tools/translate</code>
+          </div>
+          <p>Menerjemahkan teks.</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- DOCUMENTATION -->
+
+  <section id="docs" class="container section">
+
+    <div class="section-heading">
+      <small>GETTING STARTED</small>
+      <h2>Quick documentation.</h2>
+      <p>Pelajari contoh penggunaan vhann API.</p>
+    </div>
+
+    <div class="docs-grid">
+
+      <div class="docs-card">
+
+        <h3>Base URL</h3>
+
+        <div class="code-box">
+          https://your-domain.com
+        </div>
+
+        <p>
+          Ganti alamat tersebut dengan domain backend API
+          setelah backend selesai dipasang.
+        </p>
+
+      </div>
+
+      <div class="docs-card">
+
+        <h3>Try a demo</h3>
+
+        <p>
+          Masukkan teks untuk mencoba fitur uppercase.
+        </p>
+
+        <div class="demo-form">
+
+          <input
+            id="demoText"
+            type="text"
+            placeholder="Masukkan teks..."
+          >
+
+          <button onclick="runDemo()">Run</button>
+
+        </div>
+
+        <pre id="demoResult">Hasil akan muncul di sini.</pre>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div class="container footer-content">
+
+    <span>
+      © <span id="year"></span> vhann REST API
+    </span>
+
+    <span>
+      Designed for developers · Built by vhann
+    </span>
+
+  </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
