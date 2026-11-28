@@ -1,5 +1,5 @@
 
-const API_BASE_URL = "https://GANTI_DENGAN_URL_WORKER.workers.dev";
+const API_BASE_URL = "https://dark-mud-037e.hannnxc5.workers.dev";
 
 document.getElementById("year").textContent =
   new Date().getFullYear();
